@@ -13,3 +13,4 @@ Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus.
 * žaidimo būsenos išsaugojimas
 * žaidimas keturiese tinkle
 * skirtingi mašinėlių modeliai
+* mašinėlės aktyvių priedų naudojimas (greitintuvas, bomba, kliūties išmetimas)
