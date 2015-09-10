@@ -7,6 +7,7 @@ Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus.
 * rekordai
 * mašinėlės parametrų gerinimas
 * žaidimo fizika
+
 ## Norimi reikalavimai
 * žaidimo nustatymai
 * žaidimo būsenos išsaugojimas
