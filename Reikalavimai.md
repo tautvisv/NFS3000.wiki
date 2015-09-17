@@ -6,7 +6,7 @@ Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus.
 * žaidimas dviese naudojant vieną kompiuterį.
 * rekordai: laikas, per kurį surinkti taškai.
 * mašinėlės parametrų gerinimas: variklio gerinimas, ratų gerinimas, korpuso gerinimas.
-* žaidimo fizika: Mašinos gali kontaktuoti su kliūtimis bei kitomis mašinomis ir negalės išvažiuoti iš trasos. mašinos turės svorį, greitį, kurie darys įtaką smūgiui. Mašina turės manevravimo greitį.
+* žaidimo fizika: Mašinos gali kontaktuoti su kliūtimis bei kitomis mašinomis ir negalės išvažiuoti iš trasos. mašinos turės svorį, greitį, kurie darys įtaką smūgiui. Mašina turės manevravimo greitį. Trasos kliūtys generuojamos atsitiktinai.
 
 ### Norimi reikalavimai
 * žaidimo nustatymai: valdymas, žaidimo rėžimas.
