@@ -9,8 +9,8 @@ Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus.
 * žaidimo fizika: Mašinos gali kontaktuoti su kliūtimis bei kitomis mašinomis ir negalės išvažiuoti iš trasos. mašinos turės svorį, greitį, kurie darys įtaką smūgiui. Mašina turės manevravimo greitį.
 
 ### Norimi reikalavimai
-* žaidimo nustatymai: valdymas, žaidimo rėžimas
+* žaidimo nustatymai: valdymas, žaidimo rėžimas.
 * žaidimo būsenos išsaugojimas, galima išsaugoti žaidimą ir pratęsti jį įsijungus iš naujo.
-* žaidimas keturiese tinkle
+* žaidimas iki keturių žaidėjų tinkle.
 * skirtingi mašinėlių modeliai, žaidėjas galės pasikeisti savo mašinėlės išvaizdą už pinigus.
 * mašinėlės aktyvių priedų naudojimas: greitintuvas - paspaudus mygtuką, mašina pradeda greičiau važiuoti, alyva - paspaudus mygtuką, atsiranda kliūtis, kuri pasunkina manevravimą trasoje, raketa - paspaudus mygtuką, raketą numušą priekį esančią kliūti ar vairuotoja.
