@@ -2,15 +2,15 @@
 ### Aprašymas
 Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus. Žaidime bus kelios mašinėlės kurios tarpusavyje lenktiniaus išvengdamos įvairių kliučių. Žaidimo tikslas kuo greičiau pasiekti finišą.
 ### Minimalūs reikalavimai
-* žaidimo meniu
-* žaidimas dviese
-* rekordai
-* mašinėlės parametrų gerinimas
-* žaidimo fizika
+* žaidimo meniu, kuriame bus "Pradėti žaidimą veinam", "Pradėti žaidimą dviese", "Pradėti žaidimą tinkle", "Nustatymai", "išjungti žaidimą", "Geriausi rezultatai".
+* žaidimas dviese naudojant vieną kompiuterį
+* rekordai: laikas, per kurį surinkti taškai.
+* mašinėlės parametrų gerinimas: variklio gerinimas, ratų gerinimas, korpuso gerinimas.
+* žaidimo fizika: Mašinos gali kontaktuoti su kliūtimis bei kitomis mašinomis ir negalės išvažiuoti iš trasos. mašinos turės svorį, greitį, kurie darys įtaką smūgiui. Mašina turės manevravimo greitį.
 
 ### Norimi reikalavimai
-* žaidimo nustatymai
-* žaidimo būsenos išsaugojimas
+* žaidimo nustatymai: valdymas, žaidimo rėžimas
+* žaidimo būsenos išsaugojimas, galima išsaugoti žaidimą ir pratęsti jį įsijungus iš naujo.
 * žaidimas keturiese tinkle
-* skirtingi mašinėlių modeliai
-* mašinėlės aktyvių priedų naudojimas (greitintuvas, bomba, kliūties išmetimas)
+* skirtingi mašinėlių modeliai, žaidėjas galės pasikeisti savo mašinėlės išvaizdą už pinigus.
+* mašinėlės aktyvių priedų naudojimas: greitintuvas - paspaudus mygtuką, mašina pradeda greičiau važiuoti, alyva - paspaudus mygtuką, atsiranda kliūtis, kuri pasunkina manevravimą trasoje, raketa - paspaudus mygtuką, raketą numušą priekį esančią kliūti ar vairuotoja.
