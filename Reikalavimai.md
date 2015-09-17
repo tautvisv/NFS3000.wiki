@@ -2,7 +2,7 @@
 ### Aprašymas
 Projekto tikslas yra įgyvendinti žaidimą, kuris turi panaudoti OOP principus. Žaidime bus kelios mašinėlės kurios tarpusavyje lenktyniaus išvengdamos įvairių kliūčių. Žaidimo tikslas kuo greičiau pasiekti finišą.
 ### Minimalūs reikalavimai
-* žaidimo meniu, kuriame bus "Pradėti žaidimą vienam", "Pradėti žaidimą dviese", "Pradėti žaidimą tinkle", "Geriausi rezultatai", "Nustatymai", "išjungti žaidimą".
+* žaidimo meniu, kuriame bus "Pradėti žaidimą vienam", "Pradėti žaidimą dviese", "Pradėti žaidimą tinkle", "Mašinos gerinimas", "Geriausi rezultatai", "Nustatymai", "išjungti žaidimą".
 * žaidimas dviese naudojant vieną kompiuterį.
 * rekordai: laikas, per kurį surinkti taškai.
 * mašinėlės parametrų gerinimas: variklio gerinimas, ratų gerinimas, korpuso gerinimas.
